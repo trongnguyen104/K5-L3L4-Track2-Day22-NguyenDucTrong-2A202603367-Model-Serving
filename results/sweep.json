@@ -1,0 +1,582 @@
+{
+ "created": "2026-12-08T22:46:15+0700",
+ "engine": "llama.cpp version: 1.1.1-dev (build 12977, commit 1579b0254) built with Clang 22.1.8 for Windows x86_64",
+ "machine": {
+  "os": "Windows 10",
+  "arch": "AMD64",
+  "python": "3.12.10",
+  "chip": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel"
+ },
+ "model": "Qwen3-1.7B-Q4_K_M.gguf",
+ "slo": {
+  "ttft_p95_s": 2.0,
+  "itl_s": 0.1
+ },
+ "load": {
+  "kind": "open-loop poisson",
+  "burstiness": 1.0,
+  "n_per_rate": 20,
+  "n_predict": 32,
+  "ignore_eos": true,
+  "prefix": "shared",
+  "seed": 22
+ },
+ "rates": [
+  0.1,
+  0.2,
+  0.3,
+  0.5
+ ],
+ "curves": [
+  {
+   "np": 1,
+   "ctx": 4096,
+   "argv": [
+    "D:\\Con_Trai\\AIThucChien\\Lab\\K5-L3L4-Track2-Day22-NguyenDucTrong-2A202603367-Model-Serving\\llama-b12977-bin-win-cpu-x64\\llama-server.EXE",
+    "-m",
+    "models/Qwen3-1.7B-Q4_K_M.gguf",
+    "-c",
+    "4096",
+    "-np",
+    "1",
+    "--port",
+    "8792",
+    "--host",
+    "127.0.0.1",
+    "--no-webui"
+   ],
+   "points": [
+    {
+     "rate": 0.1,
+     "n": 20,
+     "n_ok": 20,
+     "n_err": 0,
+     "errors": [],
+     "wall_s": 224.718,
+     "ttft_p50_s": 14.969935600000099,
+     "ttft_p95_s": 21.381081300000005,
+     "ttft_max_s": 22.233794900001158,
+     "itl_p50_s": 0.1525399774193741,
+     "itl_p95_s": 0.1928626612903064,
+     "throughput_tok_s": 2.848016259353296,
+     "achieved_rps": 0.0890005081047905,
+     "goodput_rps": 0.0,
+     "slo_ok_frac": 0.0,
+     "offered_rps": 0.1,
+     "stable": true,
+     "requests": [
+      {
+       "ok": true,
+       "ttft_s": 2.797539199998937,
+       "e2e_s": 6.899297199999637,
+       "prompt_n": 41,
+       "cache_n": 2986
+      },
+      {
+       "ok": true,
+       "ttft_s": 8.532649400000082,
+       "e2e_s": 12.709352500000023,
+       "prompt_n": 40,
+       "cache_n": 2992
+      },
+      {
+       "ok": true,
+       "ttft_s": 16.444733899999846,
+       "e2e_s": 21.045994699999937,
+       "prompt_n": 50,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 2.8386062999998103,
+       "e2e_s": 6.940773700000136,
+       "prompt_n": 42,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 8.722604699998556,
+       "e2e_s": 12.777138399998876,
+       "prompt_n": 47,
+       "cache_n": 2992
+      },
+      {
+       "ok": true,
+       "ttft_s": 14.969935600000099,
+       "e2e_s": 19.5522148,
+       "prompt_n": 43,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 16.291883400001097,
+       "e2e_s": 20.851421100000152,
+       "prompt_n": 45,
+       "cache_n": 2992
+      },
+      {
+       "ok": true,
+       "ttft_s": 21.381081300000005,
+       "e2e_s": 27.120526700000482,
+       "prompt_n": 42,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 15.697948099999849,
+       "e2e_s": 20.30710360000012,
+       "prompt_n": 40,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 22.233794900001158,
+       "e2e_s": 26.834420600000158,
+       "prompt_n": 45,
+       "cache_n": 2992
+      },
+      {
+       "ok": true,
+       "ttft_s": 8.638160000000425,
+       "e2e_s": 13.368047100000695,
+       "prompt_n": 40,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 15.015924900000755,
+       "e2e_s": 20.99604730000101,
+       "prompt_n": 39,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 20.037298299999748,
+       "e2e_s": 25.701306199998726,
+       "prompt_n": 47,
+       "cache_n": 2992
+      },
+      {
+       "ok": true,
+       "ttft_s": 11.46324099999947,
+       "e2e_s": 17.091313200000513,
+       "prompt_n": 38,
+       "cache_n": 2989
+      },
+      {
+       "ok": true,
+       "ttft_s": 12.836707399999796,
+       "e2e_s": 18.706845599999724,
+       "prompt_n": 35,
+       "cache_n": 2992
+      },
+      {
+       "ok": true,
+       "ttft_s": 6.798720500000854,
+       "e2e_s": 14.05169879999994,
+       "prompt_n": 51,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 10.668020199998864,
+       "e2e_s": 16.22891399999935,
+       "prompt_n": 49,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 20.097757999999885,
+       "e2e_s": 25.987215099999958,
+       "prompt_n": 36,
+       "cache_n": 2992
+      },
+      {
+       "ok": true,
+       "ttft_s": 15.814821899999515,
+       "e2e_s": 21.14089679999961,
+       "prompt_n": 50,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 19.62710589999915,
+       "e2e_s": 24.71989559999929,
+       "prompt_n": 49,
+       "cache_n": 2990
+      }
+     ]
+    }
+   ],
+   "knee_rate": null
+  },
+  {
+   "np": 2,
+   "ctx": 8192,
+   "argv": [
+    "D:\\Con_Trai\\AIThucChien\\Lab\\K5-L3L4-Track2-Day22-NguyenDucTrong-2A202603367-Model-Serving\\llama-b12977-bin-win-cpu-x64\\llama-server.EXE",
+    "-m",
+    "models/Qwen3-1.7B-Q4_K_M.gguf",
+    "-c",
+    "8192",
+    "-np",
+    "2",
+    "--port",
+    "8792",
+    "--host",
+    "127.0.0.1",
+    "--no-webui"
+   ],
+   "points": [
+    {
+     "rate": 0.1,
+     "n": 20,
+     "n_ok": 15,
+     "n_err": 5,
+     "errors": [
+      "timeout after 30s"
+     ],
+     "wall_s": 228.82,
+     "ttft_p50_s": 8.342676899999788,
+     "ttft_p95_s": 24.0337025000008,
+     "ttft_max_s": 24.0337025000008,
+     "itl_p50_s": 0.3737751612903418,
+     "itl_p95_s": 0.5554755225806612,
+     "throughput_tok_s": 2.097718495274159,
+     "achieved_rps": 0.06555370297731747,
+     "goodput_rps": 0.0,
+     "slo_ok_frac": 0.0,
+     "offered_rps": 0.1,
+     "stable": true,
+     "requests": [
+      {
+       "ok": true,
+       "ttft_s": 3.737556800000675,
+       "e2e_s": 19.157002300000386,
+       "prompt_n": 41,
+       "cache_n": 2986
+      },
+      {
+       "ok": true,
+       "ttft_s": 6.977475600000616,
+       "e2e_s": 24.198746800000663,
+       "prompt_n": 46,
+       "cache_n": 2986
+      },
+      {
+       "ok": true,
+       "ttft_s": 24.0337025000008,
+       "e2e_s": 28.999581100000796,
+       "prompt_n": 50,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 3.8730536999992182,
+       "e2e_s": 16.11279889999969,
+       "prompt_n": 42,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 7.008145100000547,
+       "e2e_s": 18.525404300000446,
+       "prompt_n": 49,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 17.6567071999998,
+       "e2e_s": 29.7219757999992,
+       "prompt_n": 43,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 14.731752300000153,
+       "e2e_s": 26.349116700001105,
+       "prompt_n": 47,
+       "cache_n": 2990
+      },
+      {
+       "ok": false,
+       "ttft_s": 23.473871599999256,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": true,
+       "ttft_s": 12.144746099998883,
+       "e2e_s": 24.15232830000059,
+       "prompt_n": 40,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 17.6287812999999,
+       "e2e_s": 29.217465300000185,
+       "prompt_n": 47,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 4.157373599999119,
+       "e2e_s": 15.568768699999055,
+       "prompt_n": 40,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 8.342676899999788,
+       "e2e_s": 20.155685799998537,
+       "prompt_n": 39,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 10.836965000000419,
+       "e2e_s": 16.868782499999725,
+       "prompt_n": 49,
+       "cache_n": 2990
+      },
+      {
+       "ok": true,
+       "ttft_s": 3.3999785000014526,
+       "e2e_s": 11.64478280000003,
+       "prompt_n": 38,
+       "cache_n": 2989
+      },
+      {
+       "ok": true,
+       "ttft_s": 3.5606078000000707,
+       "e2e_s": 8.301450200000545,
+       "prompt_n": 38,
+       "cache_n": 2989
+      },
+      {
+       "ok": false,
+       "ttft_s": 26.40951899999891,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": false,
+       "ttft_s": 20.985004500000286,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": false,
+       "ttft_s": 24.079581699999835,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": false,
+       "ttft_s": 26.491107400001056,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": true,
+       "ttft_s": 21.24575249999907,
+       "e2e_s": 28.474022599999444,
+       "prompt_n": 49,
+       "cache_n": 2990
+      }
+     ]
+    }
+   ],
+   "knee_rate": null
+  },
+  {
+   "np": 4,
+   "ctx": 16384,
+   "argv": [
+    "D:\\Con_Trai\\AIThucChien\\Lab\\K5-L3L4-Track2-Day22-NguyenDucTrong-2A202603367-Model-Serving\\llama-b12977-bin-win-cpu-x64\\llama-server.EXE",
+    "-m",
+    "models/Qwen3-1.7B-Q4_K_M.gguf",
+    "-c",
+    "16384",
+    "-np",
+    "4",
+    "--port",
+    "8792",
+    "--host",
+    "127.0.0.1",
+    "--no-webui"
+   ],
+   "points": [
+    {
+     "rate": 0.1,
+     "n": 20,
+     "n_ok": 7,
+     "n_err": 13,
+     "errors": [
+      "timeout after 30s"
+     ],
+     "wall_s": 220.839,
+     "ttft_p50_s": 10.058666500000982,
+     "ttft_p95_s": 14.134446100000787,
+     "ttft_max_s": 14.134446100000787,
+     "itl_p50_s": 0.4573710354838582,
+     "itl_p95_s": 0.7967887967742201,
+     "throughput_tok_s": 1.0143146127817977,
+     "achieved_rps": 0.03169733164943118,
+     "goodput_rps": 0.0,
+     "slo_ok_frac": 0.0,
+     "offered_rps": 0.1,
+     "stable": true,
+     "requests": [
+      {
+       "ok": true,
+       "ttft_s": 4.257872599999246,
+       "e2e_s": 28.966236300000674,
+       "prompt_n": 41,
+       "cache_n": 2986
+      },
+      {
+       "ok": true,
+       "ttft_s": 14.134446100000787,
+       "e2e_s": 28.320157500000278,
+       "prompt_n": 46,
+       "cache_n": 2986
+      },
+      {
+       "ok": true,
+       "ttft_s": 13.98149850000118,
+       "e2e_s": 28.168957100000625,
+       "prompt_n": 54,
+       "cache_n": 2986
+      },
+      {
+       "ok": false,
+       "ttft_s": 21.139033600000403,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": false,
+       "ttft_s": 19.777796299998954,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": false,
+       "ttft_s": null,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": false,
+       "ttft_s": null,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": false,
+       "ttft_s": null,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": false,
+       "ttft_s": null,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": false,
+       "ttft_s": null,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": false,
+       "ttft_s": 21.825916199999483,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": false,
+       "ttft_s": 19.204138299999613,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": false,
+       "ttft_s": 19.44131610000113,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": true,
+       "ttft_s": 7.272676999999021,
+       "e2e_s": 23.725771199999144,
+       "prompt_n": 38,
+       "cache_n": 2989
+      },
+      {
+       "ok": true,
+       "ttft_s": 7.171042199999647,
+       "e2e_s": 16.37822100000085,
+       "prompt_n": 38,
+       "cache_n": 2989
+      },
+      {
+       "ok": false,
+       "ttft_s": 5.858363400000599,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": false,
+       "ttft_s": 5.27266150000105,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": false,
+       "ttft_s": 9.840735499999937,
+       "e2e_s": null,
+       "prompt_n": null,
+       "cache_n": null
+      },
+      {
+       "ok": true,
+       "ttft_s": 10.060974899999565,
+       "e2e_s": 20.493894499999442,
+       "prompt_n": 51,
+       "cache_n": 2989
+      },
+      {
+       "ok": true,
+       "ttft_s": 10.058666500000982,
+       "e2e_s": 20.491926500000773,
+       "prompt_n": 49,
+       "cache_n": 2990
+      }
+     ]
+    }
+   ],
+   "knee_rate": null
+  }
+ ]
+}
